@@ -1,0 +1,203 @@
+{
+  "meta": {
+    "title": "Gh fitness",
+    "description": "Your first website to know everything about fitness to change yourself and your life"
+  },
+  "nav": {
+    "links": {
+      "about": "About",
+      "why": "Why Me",
+      "how": "How It Works",
+      "results": "Results",
+      "coach": "Coach",
+      "faq": "FAQ"
+    },
+    "apply": "Apply",
+    "applyLong": "Apply for Coaching",
+    "menu": "Menu",
+    "brand": "Ghnaim fitness",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "backToTop": "Back to top",
+    "switchLabel": "عربي",
+    "switchAria": "اعرض الموقع بالعربية"
+  },
+  "hero": {
+    "eyebrow": "Online Fitness Coaching",
+    "line1": "Strong body.",
+    "line2": "Busy life.",
+    "subtitle": "Personalized training and nutrition programs designed to help busy professionals get leaner, stronger, and more confident.",
+    "cta": "Start Your Transformation",
+    "secondary": "View Transformations",
+    "imageAlt": "Coach Anas Ghnaim showing his back in a double biceps pose"
+  },
+  "about": {
+    "p1": "Hi, I’m <b>Anas Ghnaim</b>, a high-performance fitness coach with <b>3+ years</b> of training experience.",
+    "p2": "I’ve grown from hands-on coaching into leadership roles within PT-focused gym environments, combining real-world experience with evidence-based training.",
+    "p3": "As a natural athlete and coach, I’ve worked with clients both in-person and online, helping them build strength, improve physique, and create sustainable habits.",
+    "p4": "I also create fitness content, reaching over <b>300K+ views</b>, sharing practical, no-BS advice on training and lifestyle.",
+    "title": "About Me",
+    "stats": [
+      {
+        "number": "3+",
+        "label": "Years Experience"
+      },
+      {
+        "number": "20+",
+        "label": "PT Clients"
+      },
+      {
+        "number": "50+",
+        "label": "Coaching Sessions"
+      },
+      {
+        "number": "35+",
+        "label": "Online Clients"
+      }
+    ]
+  },
+  "why": {
+    "title": "Why I am the chosen one?",
+    "subtitle": "With a proven track record of transforming lives through personalized fitness and nutrition coaching, I bring a unique blend of expertise, passion, and results-driven strategies to help you achieve your health and fitness goals.",
+    "cards": [
+      {
+        "title": "No extreme diets",
+        "description": "Your nutrition plan is 100% customized for you — based on the foods you like and dislike. You’ll enjoy real meals, not boring diets. No restrictions, no starvation — just smart nutrition that fits your lifestyle and goals."
+      },
+      {
+        "title": "Training with Expert Guidance",
+        "description": "Every workout is tailored to your level and equipment. Each exercise comes with a detailed video tutorial by me, showing the exact form and technique for maximum results and safety. You can train either at home or in the gym."
+      },
+      {
+        "title": "Check-Ins & Full Support",
+        "description": "Every week, I personally follow up with you to track progress and make any needed adjustments. You’ll always stay accountable and motivated — and you can message me anytime if you have questions or need guidance."
+      }
+    ]
+  },
+  "how": {
+    "title": "How It Works",
+    "subtitle": "Three simple steps from applying to training with a plan made for you.",
+    "steps": [
+      {
+        "title": "Apply",
+        "description": "Fill in the short application below. It takes about two minutes and tells me where you are and where you want to be."
+      },
+      {
+        "title": "Free Consultation Call",
+        "description": "We talk through your goals, schedule and what has held you back, so we both know coaching is the right fit before you commit."
+      },
+      {
+        "title": "Get Your Custom Plan",
+        "description": "You receive training and nutrition built around your life, then we adjust it together every week as you progress."
+      }
+    ],
+    "cta": "Start With Step 1"
+  },
+  "who": {
+    "title": "Is This For You?",
+    "subtitle": "This coaching is built for busy professionals who are serious about change.",
+    "forTitle": "Who it’s for",
+    "notForTitle": "Who it’s not for",
+    "forList": [
+      "You work long hours and need training that fits around your calendar",
+      "You want to lose fat, build muscle and feel confident again",
+      "You have tried on your own and want structure and accountability",
+      "You want to enjoy your food, not live on a strict diet",
+      "You are ready to commit for at least 90 days"
+    ],
+    "notForList": [
+      "You want a quick fix or a crash diet",
+      "You are not willing to follow a plan or check in each week",
+      "You expect results without changing any habits",
+      "You are looking for a generic PDF program"
+    ]
+  },
+  "transformations": {
+    "title": "Transformations",
+    "subtitle": "Real transformations from real people who trusted the process",
+    "slideAlt": "Client before and after transformation {n}"
+  },
+  "coach": {
+    "title": "Meet Your Coach",
+    "heading": "The philosophy behind the coaching",
+    "body": "My training and nutrition systems are built to help you transform your body sustainably, in a way that fits a busy life instead of taking it over.",
+    "principles": [
+      "Train with purpose: every session has a reason",
+      "Eat food you enjoy, with no extreme diets",
+      "Stay consistent with weekly check-ins and support"
+    ],
+    "cta": "Apply for Coaching",
+    "imageAlt": "Coach Anas Ghnaim"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know before you apply.",
+    "items": [
+      {
+        "question": "How much time do I need each week?",
+        "answer": "Your plan is built around your real schedule. Most clients train 3 to 4 times a week for about an hour, and the check-in takes around 10 minutes. If you have less time, we build a shorter plan that still moves you forward."
+      },
+      {
+        "question": "What happens when I travel or have a busy week?",
+        "answer": "Tell me in advance and I adjust the plan: shorter sessions, hotel or bodyweight workouts, and simple eating guidelines for restaurants and travel. A busy week is part of the plan, not a reason to start over."
+      },
+      {
+        "question": "Do I have to follow a strict diet?",
+        "answer": "No. Your nutrition plan is built around foods you already like, with room for meals out and the occasional treat. There are no banned foods and no starving yourself."
+      },
+      {
+        "question": "Can I train at home, or do I need a gym?",
+        "answer": "Both work. Your program is written for the equipment you have, whether that is a full gym, a few dumbbells at home or just your bodyweight. Every exercise comes with a video showing the right technique."
+      },
+      {
+        "question": "How do check-ins work?",
+        "answer": "Once a week you send a short update with your weight, photos and how training and food went. I review it personally and adjust your plan. Between check-ins you can message me any time with questions."
+      }
+    ]
+  },
+  "apply": {
+    "title": "Start Your Transformation",
+    "subtitle": "Answer a few quick questions. When you submit, WhatsApp opens with your answers ready to send, and I’ll reply to book your free consultation call.",
+    "name": "Name",
+    "namePlaceholder": "Your full name",
+    "age": "Age",
+    "agePlaceholder": "e.g. 30",
+    "goal": "Main goal",
+    "goalPlaceholder": "Choose your goal",
+    "goals": [
+      "Lose fat",
+      "Build muscle",
+      "Get stronger",
+      "Improve overall health and energy",
+      "Other"
+    ],
+    "experience": "Training experience",
+    "experiencePlaceholder": "Choose your level",
+    "levels": [
+      "Beginner (under 6 months)",
+      "Intermediate (6 months to 2 years)",
+      "Advanced (2+ years)"
+    ],
+    "struggle": "What are you stuck on right now?",
+    "strugglePlaceholder": "e.g. I train but can't lose belly fat, I have no time, I keep falling off my diet...",
+    "whatsapp": "WhatsApp number",
+    "whatsappPlaceholder": "+962 7X XXX XXXX",
+    "phoneTitle": "Enter a valid phone number, including country code",
+    "submit": "Send Application on WhatsApp",
+    "otherWays": "Prefer another way to reach me?",
+    "instagram": "Instagram",
+    "email": "Email",
+    "message": {
+      "intro": "Hi Anas, I'd like to apply for coaching.",
+      "name": "Name",
+      "age": "Age",
+      "goal": "Goal",
+      "struggle": "What I'm stuck on",
+      "experience": "Training experience",
+      "whatsapp": "My WhatsApp"
+    }
+  },
+  "sticky": {
+    "applyNow": "Apply Now"
+  }
+}

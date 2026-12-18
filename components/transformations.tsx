@@ -4,24 +4,25 @@ import Image from "next/image";
 import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
 import { useRef } from "react";
+import { useLocale, useTranslations } from "next-intl";
 
-interface Transformation {
-  title: string;
-  image: string;
-}
-
-const transformations: Transformation[] = [
-  { title: "Transformation 1", image: "/images/tran3.png" },
-  { title: "Transformation 2", image: "/images/tran3.png" },
-  { title: "Transformation 3", image: "/images/tran3.png" },
-  { title: "Transformation 4", image: "/images/tran3.png" },
+// Before/after images in /public, in carousel order
+const images = [
+  "/images/transformation-1.webp",
+  "/images/transformation-4.webp",
+  "/images/transformation-2.png",
+  "/images/transformation-3.png",
 ];
 
 export default function Transformations() {
+  const t = useTranslations("transformations");
+  const locale = useLocale();
+
   const autoplay = useRef(
     Autoplay({
-      delay: 1500,
+      delay: 3000,
       stopOnInteraction: false,
+      stopOnMouseEnter: true,
     })
   );
 
@@ -29,6 +30,7 @@ export default function Transformations() {
     {
       loop: true,
       align: "center",
+      direction: locale === "ar" ? "rtl" : "ltr",
       slidesToScroll: 1,
     },
     [autoplay.current]
@@ -42,13 +44,13 @@ export default function Transformations() {
       {/* header */}
       <div className="text-center mb-16">
         <h2 className="text-4xl md:text-5xl font-bold text-secondary">
-          Transformations
+          {t("title")}
         </h2>
 
         <div className="border-t-4 border-secondary w-24 mx-auto mt-4 mb-6" />
 
         <p className="text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed">
-          Real transformations from real people who trusted the process
+          {t("subtitle")}
         </p>
       </div>
 
@@ -60,25 +62,26 @@ export default function Transformations() {
 
         <div className="overflow-hidden" ref={emblaRef}>
           {/* Track */}
-          <div className="flex -ml-6">
-            {transformations.map((item, index) => (
+          <div className="flex -ms-6">
+            {images.map((src, index) => (
               <div
-                key={index}
+                key={src}
                 className="
-                pl-6
+                ps-6
                 flex-[0_0_85%]
                 sm:flex-[0_0_60%]
                 lg:flex-[0_0_33%]
               "
               >
-                <div className="group relative rounded-3xl overflow-hidden bg-secondary border border-secondary shadow-[0_10px_40px_rgba(0,0,0,0.25)]  ">
-                  {/* Image */}
-                  <div className="relative h-105">
+                <div className="relative rounded-3xl overflow-hidden border border-secondary shadow-[0_10px_40px_rgba(0,0,0,0.25)]">
+                  {/* Same shape as the photos (279x240) so nothing is cropped */}
+                  <div className="relative aspect-279/240 bg-primary">
                     <Image
-                      src={item.image}
-                      alt={item.title}
+                      src={src}
+                      alt={t("slideAlt", { n: index + 1 })}
                       fill
-                      className="object-cover "
+                      sizes="(min-width: 1024px) 33vw, (min-width: 640px) 60vw, 85vw"
+                      className="object-contain"
                     />
                   </div>
                 </div>

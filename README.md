@@ -1,36 +1,104 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ghnaim Fitness: Coaching Portfolio Website
 
-## Getting Started
+## Overview
 
-First, run the development server:
+This is a one-page portfolio website for **Anas Ghnaim**, a fitness coach offering online and in-person coaching. Its job is to build trust and get visitors to apply for coaching.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Site title:** Gh fitness
+- **Meta description:** "Your first website to know everything about fitness to change yourself and your life"
+- **Main message:** Transform Your Body in 90 Days
+- **Target audience:** busy professionals who want to get leaner, stronger and more confident
+- **Language:** English
+- **Status:** about 90% complete
+
+## About the coach
+
+- 3+ years of training experience
+- Grew from hands-on coaching into leadership roles in PT-focused gyms
+- Natural athlete who combines real-world experience with evidence-based training
+- Creates fitness content with over 300K views, sharing practical, no-nonsense advice
+
+| Stat | Value |
+| --- | --- |
+| Years of experience | 3+ |
+| PT clients | 20+ |
+| Coaching sessions | 50+ |
+| Online clients | 35+ |
+
+**Certifications**
+
+- NASM Certified Personal Trainer
+- Liverpool Certified Nutritionist
+
+## Page structure (in order)
+
+1. **Navbar** (fixed): logo and links to About, Plan, Transformations and Meet Your Coach. It darkens on scroll and becomes a slide-in sidebar below large screens.
+2. **Hero:** full-screen background photo with a dark overlay.
+   - Label: "Online Fitness Coaching"
+   - Headline: "Transform Your Body in 90 Days"
+   - Text: "Personalized training and nutrition programs designed to help busy professionals get leaner, stronger, and more confident."
+   - Buttons: "Start Your Transformation" and "View Transformations"
+3. **About Me:** biography, four stat cards and two certification cards.
+4. **Why I am the chosen one?** (the "Plan" link), with three cards:
+   - **No extreme diets:** a custom nutrition plan built around foods the client likes, with no starvation.
+   - **Training with expert guidance:** workouts matched to the client's level and equipment, at home or in the gym, with a video tutorial by the coach for each exercise.
+   - **Check-ins and full support:** weekly follow-up, adjustments and messaging at any time.
+5. **Transformations:** auto-playing, looping carousel of client results. Subtitle: "Real transformations from real people who trusted the process".
+6. **Meet Your Coach:** short intro video about the coaching philosophy.
+7. **Start Your Transformation:** an "Apply for Coaching" button that opens a popup with these contact options:
+   - Instagram: https://www.instagram.com/ghnaim_fitness/
+   - WhatsApp: https://wa.me/962788640391
+   - Email: ghnaimanas20@gmail.com
+
+## Design
+
+| Role | Color |
+| --- | --- |
+| Primary (section backgrounds) | Charcoal `#111111` |
+| Accent (headings, buttons, borders) | Gold `#cc9a5a` |
+| Body text on dark | Light grays |
+| Headline text | White `#ffffff` |
+
+- Premium, dark, gym-inspired look with gold accents
+- Centered section headings with a short gold underline
+- Rounded cards and pill-shaped buttons
+- Subtle hover effects: scale up, glow and border highlight
+- Responsive on mobile, tablet and desktop
+
+## Tech stack
+
+- Next.js 16 (App Router)
+- React 19
+- TypeScript
+- Tailwind CSS 4 (theme colors defined in `app/globals.css`)
+- Embla Carousel with autoplay
+- Framer Motion
+- Lucide React icons
+
+```
+app/
+  layout.tsx            Metadata and navbar
+  page.tsx              Section order
+  globals.css           Colors and theme
+components/
+  navbar.tsx
+  hero.tsx
+  aboutMe.tsx
+  whyMe.tsx
+  transformations.tsx
+  meetYourCoach.tsx
+  contact.tsx
+  featuers.tsx          Animated "Premium Coaching Services" block (not on the page yet)
+public/images/          Logo, hero and transformation photos
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Run locally with `npm install` and then `npm run dev`, and open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## What still needs work
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Intro video:** the page expects `public/coach-intro.mp4`, which has not been added yet.
+- **Transformation photos:** all four slides show the same image (`tran3.png`).
+- **Client feedback section:** planned but not built.
+- **Services block:** `featuers.tsx` (Personalized Training, Nutrition Plans, Online Coaching) is built but unused. If added, it needs its own `id`, because it shares `id="plan"` with the "Why" section.
+- **Navbar:** the underline hover effect does not work (the link is missing the `group` class).
+- **Colors:** `tailwind.config.js` defines a second gold (`#D4AF37`) that differs from the one in `globals.css`. Use `#cc9a5a`.

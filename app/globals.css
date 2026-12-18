@@ -18,7 +18,22 @@
   --color-white: var(--white);
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
+}
+
+/* Arabic letters join together, so letter spacing (used on English
+   uppercase labels) would break words apart */
+[dir="rtl"] * {
+  letter-spacing: normal !important;
+}
+
+/* Keep section headings clear of the fixed navbar when jumping to an anchor */
+section[id] {
+  scroll-margin-top: 4.5rem;
 }
